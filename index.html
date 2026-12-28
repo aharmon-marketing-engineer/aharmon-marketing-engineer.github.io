@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrew Harmon's Digital Workshop</title>
+<meta name="description" content="Marketing leader. AI tinkerer. Professional asker of &quot;but how would it actually work?&quot; Projects, writing, and experiments by Andrew Harmon.">
+<meta name="theme-color" content="#f3f5f8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232438f0'/%3E%3Cpath d='M11 12a5 5 0 1 1 7 4.6c-1.6.7-2 1.6-2 3.4' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='25' r='2.2' fill='%23ff5c1a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#built">Skip to the projects</a>
+<!-- Makes the outlines wobble like pencil lines in the blueprint view -->
+<svg class="sr" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter></svg>
+
+<header>
+  <a class="name" href="#workshop">Andrew Harmon</a>
+  <nav aria-label="Main">
+    <a href="#built">Things I've built</a>
+    <a href="#written">Things I've written</a>
+    <a href="#brain">How my brain works</a>
+    <a href="#connect">About</a>
+  </nav>
+  <button class="how-switch" id="how" type="button" aria-pressed="false"><i aria-hidden="true"></i>But how would it actually work?</button>
+</header>
+
+<main>
+<section id="workshop" class="hero">
+  <div class="intro">
+    <h1>Andrew Harmon's Digital Workshop</h1>
+    <p class="lede">Part portfolio. Part experimental playground. Part evidence that curiosity occasionally gets out of hand.</p>
+    <p>I spend my days where marketing, technology, and AI collide, usually with a creative brief in one window and an agent quietly working in another.</p>
+  </div>
+
+  <button class="lamp" id="lamp" type="button" aria-label="Pull the lamp cord to see how this site works" aria-pressed="false">
+    <svg viewBox="0 0 220 260" aria-hidden="true">
+      <path d="M110 0V92" stroke="#15131c" stroke-width="5" fill="none"/>
+      <path d="M92 88h36l8 24H84z" fill="#15131c"/>
+      <path d="M84 108h52c34 14 56 40 60 72H24c4-32 26-58 60-72z" fill="#ff5c1a"/>
+      <path d="M84 108h14c-26 16-42 42-46 72H24c4-32 26-58 60-72z" fill="#d63f00"/>
+      <ellipse cx="110" cy="180" rx="86" ry="11" fill="#8f2716"/>
+      <ellipse class="bulb" cx="110" cy="183" rx="30" ry="13" fill="#fff6c9"/>
+      <g class="cord"><path d="M160 184v48" stroke="#15131c" stroke-width="3" fill="none"/><circle cx="160" cy="240" r="8" fill="#2438f0"/></g>
+    </svg>
+  </button>
+
+  <aside class="note">Every object on the bench is a few dozen lines of code, and each one is also a link. You're looking at the outlines underneath the paint. There isn't a stock photo in the building.</aside>
+
+  <div class="bench">
+    <a class="obj" href="#built">
+      <svg viewBox="0 0 220 200" aria-hidden="true">
+        <path d="M24 134h172l16 66H8z" fill="#ff5c1a"/>
+        <path d="M24 134h40l-14 66H8z" fill="#d63f00"/>
+        <path d="M24 134h172l3 11H21z" fill="#ffa376"/>
+        <ellipse cx="82" cy="140" rx="27" ry="9" fill="#15131c"/>
+        <path d="M76 140 88 62h11l-9 78z" fill="#e8e8e2"/>
+        <circle cx="96" cy="46" r="29" fill="#2438f0"/>
+        <path d="M71 32a29 29 0 0 0 38 40 34 34 0 0 1-38-40z" fill="#1626b8"/>
+        <ellipse cx="106" cy="34" rx="8" ry="6" fill="#a9b4ff"/>
+        <ellipse cx="142" cy="164" rx="16" ry="10" fill="#15131c"/><ellipse cx="142" cy="160" rx="16" ry="10" fill="#fff"/>
+        <ellipse cx="180" cy="164" rx="14" ry="10" fill="#15131c"/><ellipse cx="180" cy="160" rx="14" ry="10" fill="#2438f0"/>
+      </svg>
+      <span>Things I've built</span>
+    </a>
+    <a class="obj" href="#written">
+      <svg viewBox="0 0 240 200" aria-hidden="true">
+        <path d="M64 4h112v84H64z" fill="#fff"/>
+        <path d="M64 4h22v84H64z" fill="#d5d7ea"/>
+        <path d="M96 22h64M96 36h52M96 50h60M96 64h30" stroke="#15131c" stroke-width="4" fill="none"/>
+        <path d="M94 50h34" stroke="#ff5c1a" stroke-width="4" fill="none"/>
+        <rect x="22" y="78" width="196" height="24" rx="12" fill="#15131c"/>
+        <rect x="8" y="82" width="20" height="16" rx="5" fill="#ff5c1a"/><rect x="212" y="82" width="20" height="16" rx="5" fill="#ff5c1a"/>
+        <path d="M42 100h156l22 84a12 12 0 0 1-12 16H32a12 12 0 0 1-12-16z" fill="#2438f0"/>
+        <path d="M42 100h26l-18 100H32a12 12 0 0 1-12-16z" fill="#1626b8"/>
+        <path d="M62 112h116l4 16H58z" fill="#15131c"/>
+        <g fill="#15131c"><circle cx="66" cy="146" r="8"/><circle cx="88" cy="146" r="8"/><circle cx="110" cy="146" r="8"/><circle cx="132" cy="146" r="8"/><circle cx="154" cy="146" r="8"/><circle cx="176" cy="146" r="8"/><circle cx="60" cy="166" r="8"/><circle cx="84" cy="166" r="8"/><circle cx="108" cy="166" r="8"/><circle cx="132" cy="166" r="8"/><circle cx="156" cy="166" r="8"/><circle cx="180" cy="166" r="8"/><rect x="80" y="180" width="82" height="11" rx="5"/></g>
+      </svg>
+      <span>Things I've written</span>
+    </a>
+    <a class="obj" href="#brain">
+      <svg viewBox="0 0 180 200" aria-hidden="true">
+        <rect x="24" y="30" width="132" height="170" rx="28" fill="#a9c6ff"/>
+        <path d="M24 74h132v98a28 28 0 0 1-28 28H52a28 28 0 0 1-28-28z" fill="#6f9bff"/>
+        <path d="M58 158c-20-2-26-22-15-34-8-18 8-32 22-29 7-15 29-15 36-4 17-7 33 5 30 21 13 9 9 32-8 34-7 14-26 16-34 7-9 10-25 12-31 5z" fill="#ffb3a3"/>
+        <path d="M58 158c-20-2-26-22-15-34-8-18 8-32 22-29-14 16-16 44-7 63z" fill="#f08a76"/>
+        <path d="M90 94c-9 11 5 18-2 29s6 16 1 28M62 112c10-2 14 5 11 13M52 136c9-4 17 0 19 8M108 106c-7 7 1 14 8 11M106 136c7-5 15-2 18 4" stroke="#b8452f" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <rect x="18" y="12" width="144" height="26" rx="7" fill="#15131c"/><path d="M26 20h128" stroke="#57536a" stroke-width="3" fill="none"/>
+        <path d="M140 58v84" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span>How my brain works</span>
+    </a>
+    <a class="obj" href="#connect">
+      <svg viewBox="0 0 230 200" aria-hidden="true">
+        <path d="M66 74h98c14 22 42 62 48 106a18 18 0 0 1-18 20H36a18 18 0 0 1-18-20c6-44 34-84 48-106z" fill="#fff"/>
+        <path d="M66 74h22C62 108 48 156 48 200H36a18 18 0 0 1-18-20c6-44 34-84 48-106z" fill="#c4c8e6"/>
+        <path d="M80 54h12v24H80zM138 54h12v24h-12z" fill="#15131c"/>
+        <path d="M14 62c0-34 42-50 101-50s101 16 101 50c0 13-9 19-22 19h-18c-11 0-17-6-17-17 0-9-10-13-44-13s-44 4-44 13c0 11-6 17-17 17H36c-13 0-22-6-22-19z" fill="#ff5c1a"/>
+        <path d="M14 62c0-34 42-50 101-50-46 6-72 22-74 48-1 12 2 19 6 21H36c-13 0-22-6-22-19z" fill="#d63f00"/>
+        <circle cx="115" cy="138" r="46" fill="#15131c"/><circle cx="115" cy="138" r="17" fill="#2438f0"/>
+        <g fill="#fff"><circle cx="115" cy="107" r="7"/><circle cx="137" cy="116" r="7"/><circle cx="146" cy="138" r="7"/><circle cx="137" cy="160" r="7"/><circle cx="115" cy="169" r="7"/><circle cx="93" cy="160" r="7"/><circle cx="84" cy="138" r="7"/><circle cx="93" cy="116" r="7"/></g>
+      </svg>
+      <span>Compare notes</span>
+    </a>
+  </div>
+</section>
+
+<section id="built">
+  <div class="head">
+    <h2>Things I've built</h2>
+    <p>Experiments, working prototypes, half-built ideas with good bones, and a few finished pieces I'm proud of. The label on each one tells you which is which.</p>
+    <aside class="note">Every project answers the same questions: what the idea was, what prompted it, what I made, how it works, what I learned, and where you can try it. Unanswered questions stay off the page until there's a real answer.</aside>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects by status"></div>
+  <p class="sr" id="count" role="status"></p>
+  <div id="projects" class="projects"></div>
+</section>
+
+<section id="written">
+  <div class="head">
+    <h2>Things I've written</h2>
+    <p>The writing gets as much floor space as the machines. Working out how to say a thing is half of working out how to build it.</p>
+    <aside class="note">Long pieces get a serif typeface here and everything else gets a sans. Your eye changes gears before you've read a word.</aside>
+  </div>
+  <div id="writing"></div>
+  <p class="aside-link">There are also <a href="poetry.html">a few poems</a>.</p>
+</section>
+
+<section id="brain">
+  <div class="head">
+    <h2>How my brain works</h2>
+    <p>Three beliefs, shown with the edits left in.</p>
+    <aside class="note">The strike-throughs use HTML's own tags for deleted and inserted text. Someone built proofreading into the web in the nineties, and I'd like to shake their hand.</aside>
+  </div>
+  <ul class="beliefs">
+    <li>Start with the <del>tool</del> <ins>problem</ins>.</li>
+    <li>AI should <del>replace</del> <ins>multiply</ins> expertise. Every great asset still starts with an expert and ends with a human.</li>
+    <li>The best systems are the ones you <del>notice</del> <ins>barely notice</ins>, because they just work.</li>
+  </ul>
+  <ol class="path">
+    <li><h3>Find the snag</h3><p>Look for the interesting problem, especially one that people have politely learned to live with.</p></li>
+    <li><h3>Ask what if</h3><p>Imagine a few answers, including one that sounds a little ridiculous.</p></li>
+    <li><h3>Build a rough one</h3><p>Put AI to work on a version people can click, read, or break.</p></li>
+    <li><h3>Hand it to a human</h3><p>Somebody with judgment decides whether it ships, changes, or goes back on the shelf.</p></li>
+  </ol>
+</section>
+
+<section id="connect">
+  <div class="head">
+    <h2>Let's compare notes</h2>
+    <p>If you're figuring out where human creativity ends and intelligent technology begins, I'd love to hear how it's going.</p>
+    <aside class="note">This site is four pages, one stylesheet, two small scripts, and a game that lives in a single file. It has no framework, no cookies, and no analytics. One podcast clip comes from YouTube, and it waits until you press play. GitHub hosts it for free.</aside>
+  </div>
+  <div class="about">
+    <div id="background"></div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/andy-harmon-writes/">Find me on LinkedIn</a>
+      <a href="https://github.com/aharmon-marketing-engineer">See the workbench on GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><p>Andrew Harmon's Digital Workshop</p><a href="#workshop">Back to the bench</a></footer>
+
+<dialog id="player" aria-labelledby="player-title">
+  <div class="player-bar">
+    <h2 id="player-title"></h2>
+    <a id="player-tab" target="_blank" rel="noopener" href="#built">New tab</a>
+    <button id="player-close" type="button">Close</button>
+  </div>
+  <p class="player-turn">Turn your phone sideways to play.</p>
+  <iframe id="player-frame" allow="fullscreen; autoplay"></iframe>
+</dialog>
+
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
