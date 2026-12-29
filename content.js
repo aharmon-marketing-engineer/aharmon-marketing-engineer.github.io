@@ -274,6 +274,6 @@ const SERIES = [
 /* The About text, one paragraph per line. The first is set large. */
 const BACKGROUND = [
   "I'm a marketing leader with a weakness for elaborate projects.",
-  "I've spent 11 years in marketing, managing annual budgets in the millions and building go-to-market plans for complex technology solutions. I've been the one-man army, and I've run mixed teams of up to eight employees, contractors, and agency partners. Much of the job comes down to taking something dense and technical and giving people a reason to care.",
+  "I've spent 11 years in marketing, much of it introducing people to complicated technology. I've been the one-man army, and I've led teams of employees, contractors, and agency partners. The puzzle is usually the same: take something dense and technical, and give people a reason to care.",
   "Then there's the workshop. I've built a crew of AI agents with actual job descriptions, a strategy game about surviving IT management, and a cast of trading card monsters who embody everything wrong with your network. Most of it started with a perfectly reasonable idea. Then I got hold of it.",
 ];
