@@ -20,6 +20,8 @@ A creative workshop for AI experiments, digital projects, writing, and ideas tha
 | `agentic-marketing.html`, `.css`, `.js` | The clickable agentic marketing walkthrough. Its words are at the top of the `.js` file | Sometimes |
 | `playbook.html` | The cost reduction playbook story, and its downloads | Sometimes |
 | `playbook/` | The playbook PDF and its 19 smaller pieces | Only for a new edition |
+| `campus-guide.html` | The campus networking guide story | Sometimes |
+| `campus-guide/` | The campus networking guide PDF | Only for a new edition |
 | `poetry.html` | The poetry page | When you add a poem |
 | `images/` | Project screenshots | When you add a project |
 | `fonts/` | Three open-source typefaces | Never, ideally |
