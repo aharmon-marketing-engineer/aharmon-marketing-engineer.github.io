@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One launch, start to finish | Andrew Harmon's Digital Workshop</title>
+<meta name="description" content="Walk a made-up product launch through an agentic marketing workflow and make the calls a person makes.">
+<meta name="theme-color" content="#f3f5f8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232438f0'/%3E%3Cpath d='M11 12a5 5 0 1 1 7 4.6c-1.6.7-2 1.6-2 3.4' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='25' r='2.2' fill='%23ff5c1a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="agentic-marketing.css">
+</head>
+<body class="story">
+<a class="skip" href="#console">Skip to the walkthrough</a>
+
+<header>
+  <a class="name" href="index.html">Andrew Harmon</a>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html#built">Things I've built</a>
+    <a href="index.html#written">Things I've written</a>
+    <a href="index.html#brain">How my brain works</a>
+    <a href="index.html#connect">About</a>
+  </nav>
+</header>
+<script src="menu.js"></script>
+
+<main>
+<section class="open">
+  <div>
+    <h1>One launch, start to finish</h1>
+    <p class="lede">A made-up company has something new to sell. Follow it through our agentic marketing workflow, and make the calls a person makes.</p>
+  </div>
+  <p class="recreation"><b>This is a recreation.</b> Frostwick Refrigeration, its product, its people, and its paperwork are invented, and no live agent is connected. The order of the work and the human checkpoints come from the real thing. The web step is still being built, and it's marked that way.</p>
+</section>
+
+<section class="console" id="console" aria-label="The walkthrough">
+  <ol class="rail" id="rail"></ol>
+  <div class="crew" id="crew"></div>
+  <div class="desk">
+    <div class="scene" id="scene"><noscript><p>This walkthrough needs JavaScript. The short version: a request comes in, an expert explains it on a recorded call, sources get labeled, and a person writes the brief. MOM, our hub agent, runs strategy, planning, drafting, and review, and a person approves each stage.</p></noscript></div>
+    <aside>
+      <div class="folder"><h3>The launch folder</h3><ul id="folder"></ul></div>
+      <div class="why" id="why"></div>
+    </aside>
+  </div>
+  <p class="sr" id="say" role="status"></p>
+</section>
+</main>
+
+<footer><p>Andrew Harmon's Digital Workshop</p><a href="index.html#built">Back to the bench</a></footer>
+
+<dialog id="paper" aria-labelledby="paper-title">
+  <div class="paper-bar"><h2 id="paper-title"></h2><button type="button" id="paper-close">Close</button></div>
+  <div class="sheet" id="paper-body"></div>
+</dialog>
+
+<script src="agentic-marketing.js"></script>
+</body>
+</html>

@@ -17,6 +17,7 @@ A creative workshop for AI experiments, digital projects, writing, and ideas tha
 | `it-manager-licenses.txt` | Credits for the open-source code in the game | Rarely |
 | `encryptids.html` | The Encryptids story, on its own page | Sometimes |
 | `ping.html` | The Ping podcast story | Sometimes |
+| `agentic-marketing.html`, `.css`, `.js` | The clickable agentic marketing walkthrough. Its words are at the top of the `.js` file | Sometimes |
 | `poetry.html` | The poetry page | When you add a poem |
 | `images/` | Project screenshots | When you add a project |
 | `fonts/` | Three open-source typefaces | Never, ideally |

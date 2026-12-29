@@ -68,8 +68,8 @@ const PROJECTS = [
       ["Monthly content audit", "On the first Monday of the month, the hub checks the library for gaps and reports back."],
     ],
     bench: "In progress: web content and search review (SEO, AEO, and GEO). Still on the bench: partner promotions and performance reporting.",
-    link: "https://www.linkedin.com/pulse/how-would-actually-work-real-life-andrew-harmon-otbac/",
-    linkText: "Start the series",
+    link: "agentic-marketing.html",
+    linkText: "Walk through a launch",
     needs: "",
   },
   {
