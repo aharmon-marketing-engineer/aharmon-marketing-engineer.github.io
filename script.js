@@ -132,9 +132,12 @@ for (const p of VISIBLE) {
 
   const main = [];
   if (p.play) {
-    const play = el("button", "play", p.playText);
-    play.type = "button";
-    play.addEventListener("click", () => openPlayer(p));
+    const play = link(p.play, p.playText);
+    play.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey) return; /* let it open in a new tab */
+      event.preventDefault();
+      openPlayer(p);
+    });
     main.push(play);
   }
   if (p.link) main.push(link(p.link, p.linkText));
