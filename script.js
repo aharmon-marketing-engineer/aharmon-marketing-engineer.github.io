@@ -163,6 +163,29 @@ for (const status of ["", ...STATUSES]) {
 }
 showProjects("");
 
+/* ---------- Marketing work ---------- */
+for (const m of MARKETING) {
+  const card = el("article", "project wide asset");
+  const fan = el("div", "fan");
+  m.pages.forEach((file, i) => {
+    const page = el("img");
+    page.src = file;
+    page.width = 1000;
+    page.height = 1294;
+    page.loading = "lazy";
+    page.alt = i === 0 ? m.alt : "";
+    fan.append(page);
+  });
+  const body = el("div", "body");
+  body.append(el("p", "kind", m.kind), el("h3", "", m.title), el("p", "", m.summary));
+  const role = el("p");
+  role.append(el("b", "", "What I did: "), m.role);
+  body.append(role, link(m.link, m.linkText));
+  if (m.file) body.append(link(m.file, m.fileText));
+  card.append(fan, body);
+  $("marketing-work").append(card);
+}
+
 /* ---------- Writing ---------- */
 {
   const [lead, ...rest] = WRITING;

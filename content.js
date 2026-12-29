@@ -132,6 +132,26 @@ const EMPTY_SHELF = {
   "Signed Off": "Nothing here yet. Everything is still running.",
 };
 
+/*
+  Marketing pieces. Each one gets a full-width card.
+  pages is three pictures of the piece, front one first.
+  file is an optional PDF that opens in the browser.
+*/
+const MARKETING = [
+  {
+    title: "Enterprise Cost Reduction Playbook",
+    kind: "Longform guide for CFOs, 34 pages",
+    pages: ["images/playbook-cover.webp", "images/playbook-game-film.webp", "images/playbook-cfo-brief.webp"],
+    alt: "Three pages of the playbook, with the dark green cover in front. Chalk arrows and dollar signs are drawn on it like a football play.",
+    summary: "Fourteen plays for finding the waste in an IT budget, drawn up like a game plan and built to come apart into 19 smaller handoffs.",
+    role: "Planning, research, drafting, editing, layout, and design, all by hand in Word, InDesign, and Adobe Acrobat.",
+    link: "playbook.html",
+    linkText: "See how it's put together",
+    file: "playbook/enterprise-cost-reduction-playbook.pdf",
+    fileText: "Read the PDF (5.6 MB)",
+  },
+];
+
 /* The first entry gets the big treatment. An entry with no title is a draft slot.
    hold: true keeps an entry off the page unless SHOW_DRAFT_NOTES is true. */
 const WRITING = [
