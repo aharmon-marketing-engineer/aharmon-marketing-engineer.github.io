@@ -364,3 +364,24 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;pa
 @media(max-width:900px){.files,.files .whole{grid-template-columns:minmax(0,1fr)}nav{gap:16px}header a{font-size:15px}}
 @media(max-width:760px){.project.asset{grid-template-columns:minmax(0,1fr)}header .name{font-size:19px}nav a{font-size:20px}}
 @media(max-width:560px){.prose .sheets{grid-template-columns:minmax(0,1fr)}}
+
+/* video-watcher.html: the logbook, and paperwork from a made-up project */
+.prose .rounds{list-style:none;padding:0;width:min(100%,1000px);margin-block:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;font:17px/1.45 var(--sans)}
+.rounds li{padding:20px;border-radius:14px;background:var(--glass);box-shadow:var(--rim)}
+.rounds b{display:block;margin-bottom:8px;font-size:21px;line-height:1.15;font-weight:800;letter-spacing:-.015em}
+.rounds .stop{background:var(--spark);box-shadow:none}
+.prose .papers figure{margin:44px 0}
+.paper{padding:clamp(22px,4vw,44px);background:#fff;border-radius:4px;box-shadow:0 14px 30px -14px #15131c80;font:17px/1.5 var(--sans)}
+.paper .meta{margin-top:6px}
+.paper dl{margin:22px 0 0}
+.paper dt{padding-top:14px;border-top:1px solid #8d9ab066;font-weight:700}
+.paper dd{margin:2px 0 14px}
+.paper h4{margin:0;padding-top:16px;border-top:3px solid var(--spark);font-size:19px}
+.paper ul{margin:.5em 0 0}
+.paper .yes{margin-top:22px;padding:12px 16px;background:var(--blue);color:#fff;font-weight:700}
+.checks ul{list-style:none;padding:0;margin-top:16px}
+.checks li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding:10px 0;border-top:1px solid #8d9ab066}
+.checks b{padding:3px 0;border-radius:4px;background:#dfe4ff;color:var(--blue-deep);text-align:center;font-size:15px}
+.checks .look b{background:var(--spark);color:var(--ink)}
+@media(max-width:900px){.prose .rounds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.prose .rounds{grid-template-columns:minmax(0,1fr)}}

@@ -176,6 +176,17 @@ const MARKETING = [
     file: "qsr-kitchen/peace-of-mind-qsr-kitchen.pdf",
     fileText: "Open the PDF (2 MB)",
   },
+  {
+    title: "The Video Project Watcher",
+    kind: "Scheduled AI workflow, built with Claude",
+    pages: ["images/watcher-clip.webp", "images/watcher-paper-edit.webp"],
+    landscape: true,
+    alt: "Drawing of a finished video clip, with a technician speaking in front of grocery freezers. The plan for the edit sits behind it.",
+    summary: "Every weekday morning it checks a folder for new interview footage. It proposes the clips, waits for a yes, and hands back finished drafts with captions.",
+    role: "The goal, the workflow, the house rules, the transcripts, and the final say on every clip list. Claude wrote the code and does the editing.",
+    link: "video-watcher.html",
+    linkText: "Follow a project through",
+  },
 ];
 
 /* The first entry gets the big treatment. An entry with no title is a draft slot.

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Video Project Watcher | Andrew Harmon's Digital Workshop</title>
+<meta name="description" content="A scheduled AI workflow that finds new interview footage, proposes the clips, waits for a yes, and hands back finished video drafts.">
+<meta name="theme-color" content="#f3f5f8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232438f0'/%3E%3Cpath d='M11 12a5 5 0 1 1 7 4.6c-1.6.7-2 1.6-2 3.4' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='25' r='2.2' fill='%23ff5c1a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="story">
+<a class="skip" href="#story">Skip to the story</a>
+
+<header>
+  <a class="name" href="index.html">Andrew Harmon</a>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html#built">Things I've built</a>
+    <a href="index.html#marketing">Marketing work</a>
+    <a href="index.html#written">Things I've written</a>
+    <a href="index.html#brain">How my brain works</a>
+    <a href="index.html#connect">About</a>
+  </nav>
+</header>
+<script src="menu.js"></script>
+
+<main id="story">
+<section class="story-top">
+  <div>
+    <h1>The Video Project Watcher</h1>
+    <p class="lede">A scheduled AI workflow that finds new interview footage, proposes the clips, waits for my yes, and hands back finished video drafts.</p>
+    <p class="credit" style="margin-top:28px">Built with Claude. The pictures on this page are recreations with a made-up company.</p>
+  </div>
+  <div class="fan landscape">
+    <img src="images/watcher-clip.webp" width="1400" height="990" alt="Drawing of a finished clip in a video window: a technician in a cap speaks in front of grocery freezers, above a name card that reads Dale Winters, Field service lead.">
+    <img src="images/watcher-paper-edit.webp" width="1400" height="990" alt="">
+  </div>
+</section>
+
+<section class="prose">
+  <p>Nineteen minutes into a recorded interview, an expert says the best thing anyone will say about the product all year. It takes about thirty seconds. Then they answer the next question, everybody thanks everybody, and the recording goes into a folder.</p>
+  <p>A lot of good marketing is still in that folder.</p>
+  <p>Requests for video kept coming in, and we had very little in-house production to meet them. Turning raw footage into finished clips meant weeks of hands-on editing. So I worked with Claude to build something that could watch the folder.</p>
+
+  <h2>One building, one round</h2>
+  <p>The Video Project Watcher works like a watchman. Every weekday, at about 7:30 in the morning, a scheduled Claude task makes its round of the project folders. If nothing's new, that's the shift. If there's a fresh recording, it gets to work.</p>
+  <p>Starting a project takes a new folder and two files: the recording and its transcript, exported from Premiere Pro. A short list of speakers and their titles is optional, and it saves everybody an awkward name card. There's no request form and no prompt to write.</p>
+  <p>Each project folder also keeps a logbook. It's a tiny text file that says where the work stands, and it only knows four entries:</p>
+  <ol class="rounds">
+    <li><b>Drafting</b>The watcher reads the transcript and picks the answers that can stand alone.</li>
+    <li class="stop"><b>Awaiting approval</b>It sends a clip list, pings my phone, and stops.</li>
+    <li><b>Rendering</b>With a yes in hand, it edits, scores, brands, and checks every clip.</li>
+    <li><b>Done</b>Drafts, captions, and a quality report are waiting in the folder.</li>
+  </ol>
+
+  <h2>The door it can't open</h2>
+  <p>Before a single frame gets rendered, the watcher writes a paper edit. That's an old editing-room habit: plan the cut in words first, while changing your mind is still cheap. The plan lists where each clip starts and stops, the question that opens it, the words that come out, and the footage that goes in.</p>
+  <div class="papers">
+    <figure>
+      <div class="paper">
+        <h3>Paper edit: Walk-in freezers</h3>
+        <p class="meta">Frostwick Refrigeration, 3 clips proposed</p>
+        <dl>
+          <dt>Clip 1. How does a freezer tell you it's failing?</dt><dd>19:04 to 19:41. Runs about 34 seconds after cuts. Cutaways: compressor, night aisle.</dd>
+          <dt>Clip 2. What should a grocer check first?</dt><dd>07:12 to 07:50. Runs about 31 seconds. Cutaway: door seal.</dd>
+          <dt>Clip 3. Why do walk-ins fail in July?</dt><dd>23:30 to 24:02. Runs about 28 seconds. Cutaway: loading dock.</dd>
+        </dl>
+        <h4>Please check</h4>
+        <ul>
+          <li>Is it "Winters" or "Winter"? The transcript has both.</li>
+          <li>Clip 2 says "half of all service calls." Do we have a source?</li>
+          <li>Clip 3 names a competitor. I've cut around it.</li>
+        </ul>
+        <p class="yes">Reply "approved" to start rendering.</p>
+      </div>
+      <figcaption>A recreation of the paper edit. Frostwick, Dale Winters, and the freezers are invented.</figcaption>
+    </figure>
+  </div>
+  <p>The last part of that page may be the most useful. The watcher asks about name spellings, job titles, and claims that need backing up. It points out where the transcript probably misheard somebody.</p>
+  <p>Then it waits. I can approve the list, change it, or throw it out. Software can find a clean thirty seconds. Whether the company should say those thirty seconds out loud is a question for a person.</p>
+
+  <h2>Then the lights come on</h2>
+  <p>One yes starts everything else. The ums come out, along with the false starts and the long pauses. An animated card asks the question. Name cards introduce the speaker, licensed footage covers the cuts, and music sits well below the voice. Every clip gets its own captions file.</p>
+  <div class="sheets whole">
+    <figure><img src="images/watcher-steps.webp" width="1600" height="440" loading="lazy" alt="Three drawn frames in a row: a blue question card that asks how a freezer tells you it's failing, the technician speaking above a name card, and a cutaway shot of a dark grocery aisle with glowing freezers."><figcaption>Question, answer, cutaway.</figcaption></figure>
+  </div>
+  <p>Next, the watcher inspects its own work. Each clip goes through about two dozen checks, down to how fast the captions read and whether the same shot shows up twice. Anything questionable comes back to me on a short list, with a reason.</p>
+  <div class="papers">
+    <figure>
+      <div class="paper checks">
+        <h3>Quality report: Clip 1</h3>
+        <ul>
+          <li><b>Pass</b>Voice is at the right loudness</li>
+          <li><b>Pass</b>Name card is up long enough to read</li>
+          <li><b>Pass</b>No shot appears twice</li>
+          <li class="look"><b>Look</b>One caption goes by quickly at 0:21</li>
+          <li><b>Pass</b>End card is untouched</li>
+        </ul>
+      </div>
+      <figcaption>Five of the checks, on the same invented clip.</figcaption>
+    </figure>
+  </div>
+
+  <h2>The box that ate the expert</h2>
+  <p>In the pilot, the question sat in a neat box on top of the video. It looked great until the speaker leaned in and disappeared behind it. Now the question gets a full screen to itself.</p>
+  <p>That fix became a house rule, and it has company. Cutaway footage stays up for five to eight seconds. No clip gets more than three. The watcher applies the rules to every project, which means I only have to learn each lesson once.</p>
+  <p>The biggest problem in the pilot had very little to do with editing. It was the recording setup. So the workflow now comes with a recording checklist, for the humans.</p>
+
+  <h2>From weeks to an hour or two</h2>
+  <p>Going from raw footage to finished drafts used to take weeks of hands-on editing. Now it takes an hour or two, mostly in the background.</p>
+  <p>One run in November turned a 33-minute webinar into ten finished clips with 81 minutes of processing. The watcher took 11 minutes to read the transcript and propose the clips. After I said yes, it took 70 to edit, render, and check all ten. That's about eight minutes a clip, not counting the time it spent waiting on me.</p>
+  <p>My advice to anyone building one of these is to start with the outcome. Take inventory of whatever stands between you and it. Then sit down with Claude and work through the gaps.</p>
+  <p>Somebody will say something brilliant at minute nineteen again next month, and the recording will go into a folder. At 7:30, something will come by and try the door.</p>
+
+  <h2>Who did what</h2>
+  <p>I set the goal, the workflow, and the house rules. I also generate the transcripts in Premiere Pro and approve every clip list. Claude wrote the code, does the editing, and runs the morning check.</p>
+  <p class="credit">The real footage and paperwork stay at work. Everything pictured here was redrawn with Frostwick Refrigeration, the made-up company from <a href="agentic-marketing.html">One launch, start to finish</a>.</p>
+</section>
+</main>
+
+<footer><p>Andrew Harmon's Digital Workshop</p><a href="index.html#marketing">Back to marketing work</a></footer>
+</body>
+</html>
