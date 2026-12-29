@@ -14,7 +14,6 @@ const STATUSES = ["Live & Working", "Work in Progress", "Proof of Concept", "Bea
 /*
   Leave an answer as "" when you don't have it yet.
   art can be "monitor", "relay", or "window".
-  wide: true gives a project the full width of the gallery.
   live is an optional list of what is running today, and bench is what comes next.
   play is an optional page to open in the player, such as a game.
   shots is an optional list of screenshots, used in place of the art.
@@ -50,7 +49,6 @@ const PROJECTS = [
     title: "Agentic marketing ecosystem",
     status: "Live & Working",
     art: "relay",
-    wide: true,
     summary: "Teams of AI agents that research, plan, and draft alongside real marketers, with a human signing off between every stage.",
     idea: "Hand the busywork to machines and leave the judgment calls to people.",
     problem: "A keynote slide showed an org chart full of AI agents. It looked great. I wanted to know how it would actually work in real life.",
@@ -123,14 +121,6 @@ const PROJECTS = [
     needs: "",
   },
 ];
-
-const EMPTY_SHELF = {
-  "Live & Working": "Nothing on this shelf yet.",
-  "Work in Progress": "Nothing on this shelf yet.",
-  "Proof of Concept": "Nothing on this shelf yet. The concepts are still arguing their case.",
-  "Beautifully Unfinished": "Empty for now, which is suspicious. Something will land here.",
-  "Signed Off": "Nothing here yet. Everything is still running.",
-};
 
 /*
   Marketing pieces. Each one gets a full-width card.
@@ -269,6 +259,43 @@ const SERIES = [
     line: "Rules catch words. Editors catch meaning.",
     link: "https://www.linkedin.com/pulse/red-pen-got-promotion-expert-input-human-shaped-output-andrew-harmon-yysec/",
   },
+];
+
+/*
+  The bookshelf in How my brain works. spine is the short version printed on the
+  book, and size is how thick and how tall it looks, in pixels.
+*/
+const BOOKS = [
+  { title: "Influence: The Psychology of Persuasion", author: "Robert B. Cialdini", date: "First published in 1984",
+    about: "A social psychologist explains the principles that lead people to say yes, and how to spot them at work.",
+    spine: ["Influence", "Cialdini"], size: [72, 280] },
+  { title: "Extreme Ownership: How U.S. Navy SEALs Lead and Win", author: "Jocko Willink and Leif Babin", date: "October 2015",
+    about: "Two former SEAL officers turn combat lessons from Ramadi, Iraq, into leadership principles for teams and businesses.",
+    spine: ["Extreme Ownership", "Willink"], size: [76, 304] },
+  { title: "User Story Mapping: Discover the Whole Story, Build the Right Product", author: "Jeff Patton", date: "September 2014",
+    about: "A guide to planning software by laying out the user's whole journey, so a team shares one picture before it builds the parts.",
+    spine: ["User Story Mapping", "Patton"], size: [64, 290] },
+  { title: "Unreasonable Hospitality: The Remarkable Power of Giving People More Than They Expect", author: "Will Guidara", date: "October 2022",
+    about: "The former co-owner of Eleven Madison Park tells how generous, personal service helped make it the best restaurant in the world.",
+    spine: ["Unreasonable Hospitality", "Guidara"], size: [72, 312] },
+  { title: "The Chicago Manual of Style, 16th Edition", author: "University of Chicago Press", date: "August 2010",
+    about: "The standard reference for American book publishing, with rules for grammar, punctuation, citations, and preparing a manuscript.",
+    spine: ["Chicago Manual of Style", "16th Ed."], size: [104, 322] },
+  { title: "Persuasive Technology: Using Computers to Change What We Think and Do", author: "BJ Fogg", date: "December 2002",
+    about: "A Stanford researcher's study of how computers, websites, and software can change attitudes and behavior, ethics included.",
+    spine: ["Persuasive Technology", "Fogg"], size: [68, 300] },
+  { title: "Tiny Habits: The Small Changes That Change Everything", author: "BJ Fogg", date: "December 2019",
+    about: "A method for building habits by starting very small, tying each one to an existing routine, and celebrating right away.",
+    spine: ["Tiny Habits", "Fogg"], size: [70, 276] },
+  { title: "Masters of the Battlefield: Great Commanders From the Classical Age to the Napoleonic Era", author: "Paul K. Davis", date: "May 2013",
+    about: "A military historian profiles fifteen commanders, from ancient Greece to Napoleon, and the tactics behind their victories.",
+    spine: ["Masters of the Battlefield", "Davis"], size: [92, 316] },
+  { title: "King, Warrior, Magician, Lover: Rediscovering the Archetypes of the Mature Masculine", author: "Robert Moore and Douglas Gillette", date: "1990",
+    about: "A Jungian look at four archetypes of mature masculinity, and the immature shadow version of each.",
+    spine: ["King, Warrior, Magician, Lover", "Moore"], size: [60, 284] },
+  { title: "Taiko: An Epic Novel of War and Glory in Feudal Japan", author: "Eiji Yoshikawa, translated by William Scott Wilson", date: "English translation, September 1992",
+    about: "A historical novel about Toyotomi Hideyoshi, who rises from humble beginnings to rule a Japan worn out by civil war.",
+    spine: ["Taiko", "Yoshikawa"], size: [100, 298] },
 ];
 
 /* The About text, one paragraph per line. The first is set large. */

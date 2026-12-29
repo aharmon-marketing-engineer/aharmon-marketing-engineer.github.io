@@ -9,7 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232438f0'/%3E%3Cpath d='M11 12a5 5 0 1 1 7 4.6c-1.6.7-2 1.6-2 3.4' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='25' r='2.2' fill='%23ff5c1a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#built">Skip to the projects</a>
 <!-- Makes the outlines wobble like pencil lines in the blueprint view -->
 <svg class="sr" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter></svg>
@@ -126,8 +126,6 @@
     <p>Experiments, working prototypes, half-built ideas with good bones, and a few finished pieces I'm proud of. The label on each one tells you which is which.</p>
     <aside class="note">Every project answers the same questions: what the idea was, what prompted it, what I made, how it works, what I learned, and where you can try it. Unanswered questions stay off the page until there's a real answer.</aside>
   </div>
-  <div class="filters" id="filters" role="group" aria-label="Filter projects by status"></div>
-  <p class="sr" id="count" role="status"></p>
   <div id="projects" class="projects"></div>
 </section>
 
@@ -143,7 +141,7 @@
 <section id="written">
   <div class="head">
     <h2>Things I've written</h2>
-    <p>The writing gets as much floor space as the machines. Working out how to say a thing is half of working out how to build it.</p>
+    <p>Working out how to say a thing is half of working out how to build it.</p>
     <aside class="note">Long pieces get a serif typeface here and everything else gets a sans. Your eye changes gears before you've read a word.</aside>
   </div>
   <div id="writing"></div>
@@ -169,28 +167,13 @@
   </ol>
 
   <h3 class="sub" id="books">Books that influenced my professional trajectory</h3>
-  <ul class="stack">
-    <li><div><cite>Influence</cite><span>The Psychology of Persuasion</span></div><b>Robert B. Cialdini</b></li>
-    <li><div><cite>Extreme Ownership</cite><span>How U.S. Navy SEALs Lead and Win</span></div><b>Jocko Willink and Leif Babin</b></li>
-    <li><div><cite>User Story Mapping</cite></div><b>Jeff Patton</b></li>
-    <li><div><cite>Unreasonable Hospitality</cite><span>The Remarkable Power of Giving People More Than They Expect</span></div><b>Will Guidara</b></li>
-    <li><div><cite>The Chicago Manual of Style</cite><span>16th Edition</span></div><b>University of Chicago Press</b></li>
-    <li><div><cite>Persuasive Technology</cite></div><b>BJ Fogg</b></li>
-    <li><div><cite>Tiny Habits</cite></div><b>BJ Fogg</b></li>
-    <li><div><cite>Masters of the Battlefield</cite><span>Great Commanders from the Classical Age to the Napoleonic Era</span></div><b>Paul K. Davis</b></li>
-    <li><div><cite>King, Warrior, Magician, Lover</cite><span>Rediscovering the Archetypes of the Mature Masculine</span></div><b>Robert Moore and Douglas Gillette</b></li>
-    <li><div><cite>Taiko</cite></div><b>Eiji Yoshikawa</b></li>
-  </ul>
-  <p class="under">Also in the pile, despite not being a book: the entire <a href="https://www.behaviormodel.org/">Fogg Behavior Model</a>.</p>
-
-  <h3 class="sub" id="learning">What I'm teaching myself next</h3>
-  <p class="under">I dabble in HTML, CSS, and JSON, and I'm teaching myself Python. From January to early July 2027, I'm spending an hour a week on the technical side of AI: fifteen minutes taking apart something I've already built, twenty on a lesson, and twenty-five in the lab, where some of the breakage is on purpose.</p>
-  <ol class="path plan">
-    <li><b>January</b><h4>JSON</h4><p>Read anything my agents pass to each other, and write the contract for what belongs in it.</p></li>
-    <li><b>February to mid-March</b><h4>APIs and webhooks</h4><p>Find out what a connector really does under the hood, then make the calls myself.</p></li>
-    <li><b>Mid-March through April</b><h4>MCP and agent tools</h4><p>Learn the Model Context Protocol, a standard way for agents to find and use tools, and when it's the better design.</p></li>
-    <li><b>May to early July</b><h4>Python</h4><p>Read, run, and adjust the scripts Claude writes for me. Writing them from scratch can wait.</p></li>
-  </ol>
+  <div class="library">
+    <ul class="shelf" id="shelf"></ul>
+    <div class="under">
+      <p>Also on the shelf, despite not being a book: the entire <a href="https://www.behaviormodel.org/">Fogg Behavior Model</a>.</p>
+      <p>I dabble in HTML, CSS, and JSON, and I'm teaching myself Python.</p>
+    </div>
+  </div>
 </section>
 
 <section id="connect">

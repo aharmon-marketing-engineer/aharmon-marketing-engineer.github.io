@@ -8,10 +8,10 @@ A creative workshop for AI experiments, digital projects, writing, and ideas tha
 
 | File | What it does | How often you'll touch it |
 | --- | --- | --- |
-| `content.js` | Projects, marketing work, articles, and background | Often |
+| `content.js` | Projects, marketing work, articles, books, and background | Often |
 | `index.html` | The page and its fixed copy | Sometimes |
 | `styles.css` | Colors, type, and layout | Rarely |
-| `script.js` | The lamp, the project filters, and the game window | Rarely |
+| `script.js` | The lamp, the cards, the bookshelf, and the game window | Rarely |
 | `menu.js` | The hamburger menu on phones | Rarely |
 | `it-manager.html` | The IT Manager game, in one file | Only for a new version of the game |
 | `it-manager-licenses.txt` | Credits for the open-source code in the game | Rarely |
