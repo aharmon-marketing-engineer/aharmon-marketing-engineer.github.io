@@ -156,7 +156,7 @@ const MARKETING = [
     pages: ["images/campus-cover.webp", "images/campus-outcomes.webp", "images/campus-scenarios.webp"],
     alt: "Three pages of the guide, with the cover in front: a bold orange and charcoal headline above students crossing a campus at dusk.",
     summary: "A guide to Juniper Mist AI for the people who keep campus Wi-Fi running. It covers what the product does, what it won't do, and how to test it before you commit.",
-    role: "Subject matter expert interviews, all of the writing, and the original design in InDesign.",
+    role: "Subject matter expert interviews, all of the writing, and the design in InDesign.",
     link: "campus-guide.html",
     linkText: "See how it's put together",
     file: "campus-guide/smarter-campus-networks-guide.pdf",
