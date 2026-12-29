@@ -34,7 +34,7 @@ const PROJECTS = [
     ],
     summary: "A browser strategy game that takes you from supply closet to CTO, one overcommitted month at a time.",
     idea: "Let people play the job.",
-    problem: "Pure curiosity about what an unskilled, non-coding \"civilian\" can truly do with today's AI tools.",
+    problem: "Pure curiosity about what a marketer who only dabbles in code can truly do with today's AI tools.",
     created: "A playable prototype in a single HTML file, with four offices, 34 technologies, and a CEO who grades on their own curve.",
     made: "It started as a conversation with Copilot, then grew a rulebook and an Excel \"game engine.\" Google AI Studio helped with the concept art and interface design, Copilot turned that into a working game, and trial and error did the rest.",
     how: "Each turn is a month. Your team earns Work Points, and you split them between tickets, projects, and research. Keep Complexity, Cost, and Risk green, or start explaining yourself.",
