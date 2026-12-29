@@ -341,9 +341,15 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;pa
 .story-top .fan{padding:clamp(20px,3vw,40px) 0;background:none;overflow:visible}
 .story-top .fan img{width:56%}
 .story-top .play{display:inline-flex;align-items:center;margin-top:28px;text-decoration:none}
+/* Sideways pages, for pieces such as qsr-kitchen.html */
+.fan.landscape img,.story-top .fan.landscape img{width:78%}
+.fan.landscape img:first-child{transform:translate(-6%,-14%) rotate(-2deg)}
+.fan.landscape img:nth-child(2){transform:translate(8%,24%) rotate(4deg)}
+.fan.landscape{padding-block:clamp(56px,8vw,110px)}
 
 /* playbook.html */
 .prose .sheets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(20px,3vw,40px);width:min(100%,1000px);margin-block:48px}
+.prose .sheets.whole{grid-template-columns:minmax(0,1fr)}
 .prose .sheets figure{margin:0}
 .prose .sheets img{width:100%;border-radius:4px;box-shadow:0 14px 30px -14px #15131c80}
 .prose .sheets a{display:block}

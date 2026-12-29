@@ -166,12 +166,12 @@ showProjects("");
 /* ---------- Marketing work ---------- */
 for (const m of MARKETING) {
   const card = el("article", "project wide asset");
-  const fan = el("div", "fan");
+  const fan = el("div", m.landscape ? "fan landscape" : "fan");
   m.pages.forEach((file, i) => {
     const page = el("img");
     page.src = file;
-    page.width = 1000;
-    page.height = 1294;
+    page.width = m.landscape ? 1400 : 1000;
+    page.height = m.landscape ? 990 : 1294;
     page.loading = "lazy";
     page.alt = i === 0 ? m.alt : "";
     fan.append(page);

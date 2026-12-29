@@ -22,6 +22,8 @@ A creative workshop for AI experiments, digital projects, writing, and ideas tha
 | `playbook/` | The playbook PDF and its 19 smaller pieces | Only for a new edition |
 | `campus-guide.html` | The campus networking guide story | Sometimes |
 | `campus-guide/` | The campus networking guide PDF | Only for a new edition |
+| `qsr-kitchen.html` | The restaurant infographic story | Sometimes |
+| `qsr-kitchen/` | The restaurant infographic PDF | Only for a new edition |
 | `poetry.html` | The poetry page | When you add a poem |
 | `images/` | Project screenshots | When you add a project |
 | `fonts/` | Three open-source typefaces | Never, ideally |

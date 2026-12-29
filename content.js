@@ -134,7 +134,8 @@ const EMPTY_SHELF = {
 
 /*
   Marketing pieces. Each one gets a full-width card.
-  pages is three pictures of the piece, front one first.
+  pages is two or three pictures of the piece, front one first.
+  landscape: true is for pieces with sideways pages.
   file is an optional PDF that opens in the browser.
 */
 const MARKETING = [
@@ -161,6 +162,19 @@ const MARKETING = [
     linkText: "See how it's put together",
     file: "campus-guide/smarter-campus-networks-guide.pdf",
     fileText: "Read the PDF (1.1 MB)",
+  },
+  {
+    title: "The Peace of Mind QSR Kitchen",
+    kind: "Infographic for quick service restaurants, 2 pages",
+    pages: ["images/qsr-front.webp", "images/qsr-back.webp"],
+    landscape: true,
+    alt: "Both sides of the infographic, with the front on top: an orange title banner above a cutaway restaurant ringed by eleven callouts.",
+    summary: "The technology behind a fast food lunch rush, drawn as a restaurant you can look inside. Eleven callouts show what each system does and where it does it.",
+    role: "Research, planning, writing, and design, end to end in Illustrator.",
+    link: "qsr-kitchen.html",
+    linkText: "Look around the restaurant",
+    file: "qsr-kitchen/peace-of-mind-qsr-kitchen.pdf",
+    fileText: "Open the PDF (2 MB)",
   },
 ];
 
