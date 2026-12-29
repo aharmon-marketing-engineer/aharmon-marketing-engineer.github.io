@@ -115,7 +115,7 @@ const PROJECTS = [
     idea: "Build a portfolio that behaves like a workshop.",
     problem: "Most portfolios tell you what someone did. Few of them show you how it works.",
     created: "A small site with a lamp that reveals the wiring.",
-    how: "Pull the lamp cord, or press the button that asks the question.",
+    how: "Pull the lamp cord. The paint comes off and the notes come out.",
     learned: "",
     link: "#workshop",
     linkText: "Go find the lamp",

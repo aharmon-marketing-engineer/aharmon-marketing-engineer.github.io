@@ -20,22 +20,12 @@ function draftNote(text) {
   return p;
 }
 
-/* ---------- The lamp and the button that asks the question ---------- */
-const howIsOn = () => document.body.classList.contains("how");
-function setHow(on) {
-  /* Remember what's at the top of the screen, so the page doesn't jump. */
-  const blocks = [...document.querySelectorAll("section .intro, section .head, .project, .feature, .series li, .page, .beliefs li, .path li, .about")];
-  const here = blocks.find((b) => b.getBoundingClientRect().bottom > 120) || blocks[blocks.length - 1];
-  const before = here.getBoundingClientRect().top;
-  document.body.classList.toggle("how", on);
-  $("how").setAttribute("aria-pressed", on);
+/* ---------- The lamp: pull the cord to see the blueprint ---------- */
+$("lamp").addEventListener("click", () => {
+  const on = document.body.classList.toggle("how");
   $("lamp").setAttribute("aria-pressed", on);
   for (const d of document.querySelectorAll(".project details")) d.open = on;
-  window.scrollBy({ top: here.getBoundingClientRect().top - before, behavior: "instant" });
-}
-for (const id of ["how", "lamp"]) {
-  $(id).addEventListener("click", () => setHow(!howIsOn()));
-}
+});
 
 /* ---------- Project pictures ---------- */
 const BOT = `<path d="M58 86V70" stroke="#15131c" stroke-width="4"/><circle cx="58" cy="66" r="6" fill="#ff5c1a"/><rect x="28" y="86" width="60" height="46" rx="12" fill="#fff"/><path d="M40 86h8v46h-8a12 12 0 0 1-12-12V98a12 12 0 0 1 12-12z" fill="#c4c8e6"/><circle cx="50" cy="108" r="6" fill="#15131c"/><circle cx="70" cy="108" r="6" fill="#15131c"/><rect x="34" y="138" width="48" height="52" rx="8" fill="#2438f0"/>`;
@@ -120,7 +110,7 @@ function projectCard(p) {
   }
   if (answers.children.length) {
     const details = el("details");
-    details.open = howIsOn();
+    details.open = document.body.classList.contains("how");
     details.append(el("summary", "", "How it works, and why"), answers);
     body.append(details);
   }
