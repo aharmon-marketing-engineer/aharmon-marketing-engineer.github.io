@@ -15,7 +15,7 @@ A creative workshop for AI experiments, digital projects, writing, and ideas tha
 | `menu.js` | The hamburger menu on phones | Rarely |
 | `it-manager.html` | The IT Manager game, in one file | Only for a new version of the game |
 | `it-manager-licenses.txt` | Credits for the open-source code in the game | Rarely |
-| `marketing-engineer.html` | What a Marketing Engineer is, with credit to Profound's guide | Sometimes |
+| `marketing-engineer.html` | What a Marketing Engineer is, by way of Andrew's own path | Sometimes |
 | `encryptids.html` | The Encryptids story, on its own page | Sometimes |
 | `ping.html` | The Ping podcast story | Sometimes |
 | `agentic-marketing.html`, `.css`, `.js` | The clickable agentic marketing walkthrough. Its words are at the top of the `.js` file | Sometimes |

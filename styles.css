@@ -386,8 +386,6 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;pa
 /* marketing-engineer.html */
 .jigsaw{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 24px #3a466440)}
 .jigsaw text{font:800 30px var(--sans);letter-spacing:-.02em;text-anchor:middle}
-.prose .rounds.three{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:760px){.prose .rounds.three{grid-template-columns:minmax(0,1fr)}}
 
 /* The question at the end of each project page */
 .question{display:grid;justify-items:center;gap:18px;padding-top:0;text-align:center}
